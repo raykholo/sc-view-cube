@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "view-cube",
+  "name": "View Cube",
+  "kind": "model",
+  "version": "1.0.0",
+  "licence": "MIT",
+  "min_app_version": "0.59.0",
+  "summary": "A labelled view cube, made to be used as a custom view navigator.",
+  "description": "README.md",
+  "category": "other",
+  "tags": ["view-navigator", "navigator", "cube"],
+  "files": [
+    { "path": "Viewcube-navigator.sc", "role": "design" },
+    { "path": "docs/iso.png", "role": "image" },
+    { "path": "docs/front.png", "role": "image" },
+    { "path": "docs/top.png", "role": "image" }
+  ]
+}
