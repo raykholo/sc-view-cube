@@ -1,6 +1,6 @@
 # View Cube
 
-A view cube with its view name on every face (FRONT, BACK, LEFT, RIGHT, TOP, BOTTOM), made to be used as a view navigator: click a face and SolidCraft looks straight at it. A contributed design, used with permission.
+A view cube with its view name on every face (FRONT, BACK, LEFT, RIGHT, TOP, BOTTOM), made to be used as a view navigator: click a face and SolidCraft looks straight at it.
 
 ![View Cube](docs/iso.png)
 
